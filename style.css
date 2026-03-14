@@ -1,0 +1,28 @@
+.element {
+    width: 200px;
+    height: 200px;
+    background-color: #FF5E1F;
+    display:grid;
+    margin-left: auto;
+    margin-right: auto;
+    animation-name: drop-down;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes drop-down {
+    0% {
+       
+    }
+    50% {
+         transform: translateY(500px);
+         margin-bottom: 5vh;
+         background-color: #1FC0FF;
+    }
+    100%{
+        transform: translateY(-20px);
+        margin-top: 5vh;
+    }
+
+}
